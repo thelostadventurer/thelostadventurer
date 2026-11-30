@@ -2,6 +2,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&size=30&duration=2000&pause=800&color=F6C736&multiline=true&width=670&height=170&separator=%3C&lines=Hear+me+now%2C+o+thou+bleak+and+unbearable+world%2C%3CThou+art+base+and+debauched+as+can+be+;%3CAnd+a+knight%2C+with+his+banners+all+bravely+unfurled%2C%3CNow+hurls+down+his+gauntlet+to+thee~~!!)](https://git.io/typing-svg)
 
+# HI IDC WHO U ARE, COLOR MY TREE !!!! https://colormytree.me/2026/01M8MVBJREP00FN1A3AGD1XXVS MERRY CHRIMAS
+
 
 <p align="left">
 <img width="60" height="60" alt="gif4" src="https://github.com/user-attachments/assets/a34a669c-466f-46d3-8998-fa1b5625bf13" />
