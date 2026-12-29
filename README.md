@@ -22,6 +22,9 @@
 <p align="left">dni proship, mcyt boundary breakers, terfs, bigots, endos/pro endos, gen ai users&supporters, just anythin wacky in general.
   <p align="left">i tend to afk and allow others to cud freely, pls lmk if anyone im cuddling with is a weirdo yahh? yaah!
     
+<p align="left">i dc a lot sorrreee :3 
+
+    
 <p align="left">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=m4fra205b80h43oan5cnuallw&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=m4fra205b80h43oan5cnuallw&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color=4e9db1&bar_color_cover=true">
